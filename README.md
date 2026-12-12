@@ -2,6 +2,17 @@
 
 Engineering at Equifax.
 
+## Merged open source contributions
+
+| Pull request | What changed | Merged |
+|---|---|---|
+| [Troposphere #2375](https://github.com/cloudtools/troposphere/pull/2375) | Preserved `UpdateReplacePolicy` when importing CloudFormation resources. | Dec 12, 2026 |
+| [Troposphere #2374](https://github.com/cloudtools/troposphere/pull/2374) | Aligned the package’s minimum Python requirement with its supported versions. | Dec 12, 2026 |
+| [pytest-env #358](https://github.com/pytest-dev/pytest-env/pull/358) | Preserved the order of `.env` assignments when skipping variables already set. | Nov 23, 2026 |
+| [kafka-python #3198](https://github.com/dpkp/kafka-python/pull/3198) | Kept Python 3.8 and 3.9 CI jobs on Ubuntu 24.04. | Nov 20, 2026 |
+
+---
+
 I build open-source tools for site reliability engineering, Apache Kafka operations, AWS, Google Cloud and teams shipping software with large language models. Each project below is MIT licensed. Every project has code, tests and CI, and every README states exactly what works today.
 
 ## SRE and reliability
