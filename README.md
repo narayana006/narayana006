@@ -4,12 +4,16 @@ Engineering at Equifax.
 
 ## Merged open source contributions
 
-| Pull request | What changed | Merged |
-|---|---|---|
-| [Troposphere #2375](https://github.com/cloudtools/troposphere/pull/2375) | Preserved `UpdateReplacePolicy` when importing CloudFormation resources. | Dec 12, 2026 |
-| [Troposphere #2374](https://github.com/cloudtools/troposphere/pull/2374) | Aligned the package’s minimum Python requirement with its supported versions. | Dec 12, 2026 |
-| [pytest-env #358](https://github.com/pytest-dev/pytest-env/pull/358) | Preserved the order of `.env` assignments when skipping variables already set. | Nov 23, 2026 |
-| [kafka-python #3198](https://github.com/dpkp/kafka-python/pull/3198) | Kept Python 3.8 and 3.9 CI jobs on Ubuntu 24.04. | Nov 20, 2026 |
+| Pull request | What changed |
+|---|---|
+| [Troposphere #2380](https://github.com/cloudtools/troposphere/pull/2380) | Preserved objects and arrays passed to `Fn::ToJsonString` during template imports. |
+| [Troposphere #2379](https://github.com/cloudtools/troposphere/pull/2379) | Preserved the `Rules` section when importing CloudFormation templates. |
+| [Troposphere #2376](https://github.com/cloudtools/troposphere/pull/2376) | Allowed JSON strings for the SSO permission set’s `InlinePolicy`. |
+| [Troposphere #2377](https://github.com/cloudtools/troposphere/pull/2377) | Handled intrinsic functions in Auto Scaling rolling update size checks. |
+| [Troposphere #2375](https://github.com/cloudtools/troposphere/pull/2375) | Preserved `UpdateReplacePolicy` when importing CloudFormation resources. |
+| [Troposphere #2374](https://github.com/cloudtools/troposphere/pull/2374) | Aligned the package’s minimum Python requirement with its supported versions. |
+| [pytest-env #358](https://github.com/pytest-dev/pytest-env/pull/358) | Preserved the order of `.env` assignments when skipping variables already set. |
+| [kafka-python #3198](https://github.com/dpkp/kafka-python/pull/3198) | Kept Python 3.8 and 3.9 CI jobs on Ubuntu 24.04. |
 
 ---
 
