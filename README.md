@@ -6,6 +6,7 @@ Engineering at Equifax.
 
 | Pull request | What changed |
 |---|---|
+| [Troposphere #2383](https://github.com/cloudtools/troposphere/pull/2383) | Preserved whole-property list intrinsics when importing CloudFormation templates. |
 | [Troposphere #2382](https://github.com/cloudtools/troposphere/pull/2382) | Added required property validation for Application Load Balancer target groups. |
 | [Troposphere #2381](https://github.com/cloudtools/troposphere/pull/2381) | Reconstructed nested WAFv2 statements when importing CloudFormation templates. |
 | [Troposphere #2380](https://github.com/cloudtools/troposphere/pull/2380) | Preserved objects and arrays passed to `Fn::ToJsonString` during template imports. |
