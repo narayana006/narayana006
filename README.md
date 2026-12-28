@@ -4,8 +4,16 @@ Engineering at Equifax.
 
 ## Merged open source contributions
 
+**17 merged contributions across 4 upstream projects.**
+
 | Pull request | What changed |
 |---|---|
+| [Pygments #3564](https://github.com/pygments/pygments/pull/3564) | Kept parenthesized shell output from being mistaken for virtual environment prompts. |
+| [Pygments #3567](https://github.com/pygments/pygments/pull/3567) | Preserved absolute token offsets in delegated PostgreSQL bodies. |
+| [Pygments #3566](https://github.com/pygments/pygments/pull/3566) | Matched PostgreSQL dollar-quote tags case-sensitively. |
+| [Pygments #3565](https://github.com/pygments/pygments/pull/3565) | Matched configured code tags containing punctuation literally. |
+| [Pygments #3561](https://github.com/pygments/pygments/pull/3561) | Recognized digit separators in PostgreSQL decimal literals. |
+| [Troposphere #2384](https://github.com/cloudtools/troposphere/pull/2384) | Preserved `Type` fields in data when importing CloudFormation templates. |
 | [Troposphere #2383](https://github.com/cloudtools/troposphere/pull/2383) | Preserved whole-property list intrinsics when importing CloudFormation templates. |
 | [Troposphere #2382](https://github.com/cloudtools/troposphere/pull/2382) | Added required property validation for Application Load Balancer target groups. |
 | [Troposphere #2381](https://github.com/cloudtools/troposphere/pull/2381) | Reconstructed nested WAFv2 statements when importing CloudFormation templates. |
@@ -17,6 +25,8 @@ Engineering at Equifax.
 | [Troposphere #2374](https://github.com/cloudtools/troposphere/pull/2374) | Aligned the package’s minimum Python requirement with its supported versions. |
 | [pytest-env #358](https://github.com/pytest-dev/pytest-env/pull/358) | Preserved the order of `.env` assignments when skipping variables already set. |
 | [kafka-python #3198](https://github.com/dpkp/kafka-python/pull/3198) | Kept Python 3.8 and 3.9 CI jobs on Ubuntu 24.04. |
+
+Browse [all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Anarayana006+is%3Amerged+-user%3Anarayana006) · [open pull requests](https://github.com/pulls?q=is%3Apr+author%3Anarayana006+is%3Aopen+-user%3Anarayana006).
 
 ---
 
